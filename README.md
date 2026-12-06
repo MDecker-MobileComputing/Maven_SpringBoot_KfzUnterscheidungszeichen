@@ -39,10 +39,10 @@ JSON-Response für Abfrage der Anzahl:
 JSON-Response für Abfrage "bad":
 ```
 {
-    "erfolgreich": true,
+    "erfolgreich"  : true,
     "fehlermeldung": "",
     "unterscheidungszeichen": {
-        "kuerzel": "BAD",
+        "kuerzel"  : "BAD",
         "bedeutung": "Baden-Baden",
         "kategorie": "Baden-Württemberg"
     }
