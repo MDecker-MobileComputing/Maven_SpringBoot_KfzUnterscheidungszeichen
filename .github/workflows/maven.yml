@@ -8,6 +8,7 @@ on:
 jobs:
   job-fatjar:
     runs-on: ${{ matrix.os-version }}
+    timeout-minutes: 10
     strategy:
       matrix:
         java-version: [21, 25]
